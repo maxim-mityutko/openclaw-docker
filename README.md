@@ -1,6 +1,6 @@
 # OpenClaw Docker
 
-![Static Badge](https://img.shields.io/badge/OpenClaw%20Image-v2026.10.9-green)
+![Static Badge](https://img.shields.io/badge/OpenClaw%20Image-v2026.12.24-green)
 
 Custom OpenClaw container image with extra command-line tools, Vaultwarden
 secret access through `rbw`, and bundled custom extensions.
